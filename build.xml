@@ -3,7 +3,7 @@
 	<property environment="env"/>
 	<property name="workspace_loc:scec_vdo_vtk/resources/SCECVDOlogo.png" value="resources/SCECVDOlogo.png"/>
 	<property name="debuglevel" value="source,lines,vars"/>
-	<property name="release" value="11"/>
+	<property name="release" value="21"/>
 	<property name="version" value="24.10.0"/>
 
 	<property name="main.class" value="org.scec.vtk.main.MainGUI"/>
